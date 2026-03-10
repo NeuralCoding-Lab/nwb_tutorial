@@ -1,0 +1,16 @@
+name: nwb_analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip>=22.0
+  - numpy
+  - joblib
+  - tqdm
+  - pynwb=3.1
+  - pandas
+  - seaborn
+  - matplotlib
+  - scipy
+  - nwbwidgets
